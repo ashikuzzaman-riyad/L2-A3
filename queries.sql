@@ -17,23 +17,18 @@ order by b.id asc;
 
 
 
--- ============================================
--- Query 2: Events with No Booking History
--- NOT EXISTS
--- ============================================
-
-SELECT
-    e.id AS event_id,
-    e.title,
-    e.category
-FROM events AS e
-WHERE NOT EXISTS (
-    SELECT 1
-    FROM bookings AS b
-    WHERE b.event_id = e.id
+-- 2
+select 
+  e.id as event_id,
+  e.title,
+  e.category
+from events as e
+where not exists (
+  select 1
+  from bookings as b 
+  where b.event_id = e.id
 )
-ORDER BY e.id ASC;
-
+order by e.id asc;
 
 -- ============================================
 -- Query 3: Available Tech Events
