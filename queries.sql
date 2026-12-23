@@ -45,26 +45,25 @@ order by
   id asc;
 
 
--- ============================================
--- Query 4: Ticket Sales and Revenue
--- WHERE, GROUP BY, HAVING, COUNT, SUM
--- ============================================
 
-SELECT
-    e.id AS event_id,
-    e.title,
-    COUNT(b.id) AS confirmed_bookings,
-    SUM(b.tickets_booked) AS tickets_sold,
-    SUM(b.total_price) AS revenue
-FROM events AS e
-INNER JOIN bookings AS b
-    ON e.id = b.event_id
-WHERE b.status = 'confirmed'
-GROUP BY e.id, e.title
-HAVING COUNT(b.id) > 2
-ORDER BY revenue DESC, e.id ASC;
+-- 4
+select
+  e.id as event_id,
+  e.title,
+  count(b.id) as confirmed_bookings,
+  sum(b.tickets_booked) as tickets_sold,
+  sum(b.total_price) as revenue
+from events as e
+inner join bookings as b 
+  on e.id = b.event_id
+where b.status = 'confirmed'
+group by 
+  e.id,
+  e.title
+having count(b.id) > 2
+order by 
+  revenue desc,
+  e.id asc;
 
 
--- ============================================
--- END OF QUERIES
--- ============================================
+
