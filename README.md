@@ -143,10 +143,10 @@ I have included the video links for the four viva topics below.
 
 | No. | Topic | Video Link |
 |:---:|---|---|
-| 1 | Primary Keys | [Watch Video](https://drive.google.com/file/d/1kVnFPJU21J69SmTC6UxrnWU_XBrgexN6/view?usp=drive_link) |
-| 2 | Foreign Keys | [Watch Video](https://drive.google.com/file/d/1Oo1asLcYQgr3EcZbQxdHm17CxjKNP-Ei/view?usp=drive_link) |
-| 3 | WHERE vs HAVING | [Watch Video](https://drive.google.com/file/d/1G0aEbYAwLzeHJDOyS9ODeF-a1wFrzQGl/view?usp=drive_link) |
-| 4 | INNER JOIN vs LEFT JOIN | [Watch Video](https://drive.google.com/file/d/1gqBzwirmoN3qZn62axZiAP8tgnjgt_o_/view?usp=drive_link) |
+| 1 | Primary Keys | [Watch Video](https://drive.google.com/file/d/1Mge_57-00Jdx9jLYZn1Pkv2rKsnd6i3l/view?usp=sharing) |
+| 2 | Foreign Keys | [Watch Video](https://drive.google.com/file/d/1I9U0gIMb2vFJ-F5HnwQlAlNztfPf21eR/view?usp=sharing) |
+| 3 | WHERE vs HAVING | [Watch Video](https://drive.google.com/file/d/1OQQUHn5S8i-1osUpCmzNSBfyX-2IZ7LO/view?usp=sharing) |
+| 4 | INNER JOIN vs LEFT JOIN | [Watch Video](https://drive.google.com/file/d/1AwuU4Ra7g97TMB3kIcV2GwyLLqt_Sy9p/view?usp=sharing) |
 
 ## What I Learned
 
